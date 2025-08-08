@@ -1,0 +1,97 @@
+@import "tailwindcss";
+
+body {
+    font-family: 'Poppins', sans-serif !important;
+}
+
+/*new updates*/
+.ant-statistic-content-value {
+    font-size: 14px;
+}
+
+.ant-input-lg,
+.ant-input-lg:focus,
+.ant-input-lg:hover {
+    font-size: 14px;
+    background-color: #ebf1f5 !important;
+}
+
+.ant-input-lg {
+    border-color: #9ca3af;
+}
+
+.ant-input-lg:is(:hover, :focus) {
+    border-color: #3476a5;
+    box-shadow: 0 0 1 1 #3476a5;
+}
+
+.otp-modal .ant-modal-content,
+.otp-modal .ant-modal-title {
+    background-color: #ebf1f5;
+}
+
+.otp-modal .ant-modal-footer :is(.ant-btn-default, .ant-btn-default:hover, .ant-btn-default:focus) {
+    background-color: #ebf1f5;
+    border-color: #9ca3af;
+}
+
+.otp-modal .ant-modal-footer .ant-btn-default:is(:hover, :focus) {
+    border-color: #3476a5;
+    box-shadow: 0 0 1 1 #3476a5;
+    color: #3476a5;
+}
+
+.otp-modal .ant-modal-footer :is(.ant-btn-primary, .ant-btn-primary:hover, .ant-btn-primary:focus) {
+    background-color: #4397d3;
+}
+
+.otp-modal .ant-modal-footer .ant-btn-primary:is(:hover, :focus) {
+    background-color: #4397d3;
+    box-shadow: 0 0 1 1 #4397d3;
+    opacity: 0.8;
+}
+
+.otp-modal .ant-modal-close:is(:hover, :focus) {
+    background-color: rgba(26, 120, 132, 0.144);
+}
+
+#resend-otp-button:disabled {
+    color: #9ca3af !important;
+}
+
+.resend-otp-button {
+    color: #4397d3 !important;
+}
+
+.resend-otp-button:is(:hover, :focus) {
+    color: #3476a5a9 !important;
+}
+
+.otp-modal .ant-form-item-explain-error {
+    text-align: center;
+}
+
+.sign-in-form .ant-input-outlined:is(:hover, :focus) {
+    border-color: #3476a5;
+    box-shadow: 0 0 1 1 #3476a5;
+}
+
+.sign-in-form .ant-input-password:is(:hover, :focus),
+.sign-in-form .ant-input-outlined:focus-within {
+    border-color: #3476a5;
+    box-shadow: 0 0 1 1 #3476a5;
+}
+
+.ant-message .ant-message-notice-wrapper .ant-message-notice-content {
+
+    background-color: #323232ea;
+    color: #ebf1f5;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+    font-size: 14px;
+}
+
+:where(.css-dev-only-do-not-override-36gkoj).ant-message .ant-message-notice-wrapper .ant-message-info>.anticon,
+:where(.css-dev-only-do-not-override-36gkoj).ant-message .ant-message-notice-wrapper .ant-message-loading>.anticon {
+    color: #ebf1f5;
+}
+

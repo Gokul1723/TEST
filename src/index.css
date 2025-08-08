@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+@font-face {
+    font-family: 'Poppins';
+    src: url('https://d23lxg2o0ozuov.cloudfront.net/images/Poppins-Regular.ttf') format('truetype');
+    font-weight: 500;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Poppins';
+    src: url('https://d23lxg2o0ozuov.cloudfront.net/images/Poppins-Medium.ttf') format('truetype');
+    font-weight: 400;
+    font-style: italic;
+}
+
+body {
+    font-family: 'Poppins', sans-serif !important;
+}
+
+.ant-form-item-control-input-content #email,
+.ant-form-item-control-input-content #password,
+.ant-form-item-control-input-content #fullname,
+.ant-form-item-label label,
+.ant-form,
+.ant-form-item-control-input-content {
+    font-family: 'Poppins', sans-serif !important;
+}
+
+.side-bar {
+    transition: all 1s ease-out;
+}
+/*#2e66d0*/
